@@ -1,0 +1,50 @@
+{"agent": "The basic plan includes unlimited local calls and", "user": "okay", "label": "backchannel"}
+{"agent": "The basic plan includes unlimited local calls and", "user": "mm-hmm", "label": "backchannel"}
+{"agent": "You can collect it from our branch on Main Street", "user": "okay okay", "label": "backchannel"}
+{"agent": "So the main difference between the two is", "user": "I see", "label": "backchannel"}
+{"agent": "So the main difference between the two is", "user": "right", "label": "backchannel"}
+{"agent": "Delivery usually takes three to five working days", "user": "got it", "label": "backchannel"}
+{"agent": "Your order should arrive by tomorrow evening", "user": "yeah yeah", "label": "backchannel"}
+{"agent": "Your order should arrive by tomorrow evening", "user": "perfect", "label": "backchannel"}
+{"agent": "First, open the app and go to settings, then", "user": "right, got it", "label": "backchannel"}
+{"agent": "The warranty covers manufacturing defects for one year", "user": "makes sense", "label": "backchannel"}
+{"agent": "The warranty covers manufacturing defects for one year", "user": "uh huh, sure", "label": "backchannel"}
+{"agent": "After that you'll get a one-time code that", "user": "hmm okay", "label": "backchannel"}
+{"agent": "The monthly fee comes to around twenty dollars", "user": "wow okay", "label": "backchannel"}
+{"agent": "That covers everything in the starter pack", "user": "cool cool", "label": "backchannel"}
+{"agent": "We've processed the refund to your account", "user": "oh great, thank you", "label": "backchannel"}
+{"agent": "The basic plan includes unlimited local calls and", "user": "how much is it?", "label": "needs_response"}
+{"agent": "You can collect it from our branch on Main Street", "user": "which city?", "label": "needs_response"}
+{"agent": "Delivery usually takes three to five working days", "user": "right, but do you ship to Canada?", "label": "needs_response"}
+{"agent": "So the main difference between the two is", "user": "can you repeat that", "label": "needs_response"}
+{"agent": "Your order should arrive by tomorrow evening", "user": "what time tomorrow?", "label": "needs_response"}
+{"agent": "First, open the app and go to settings, then", "user": "where is settings", "label": "needs_response"}
+{"agent": "The warranty covers manufacturing defects for one year", "user": "okay what about water damage", "label": "needs_response"}
+{"agent": "After that you'll get a one-time code that", "user": "I'm not getting the code", "label": "needs_response"}
+{"agent": "The monthly fee comes to around twenty dollars", "user": "is there a yearly option", "label": "needs_response"}
+{"agent": "That covers everything in the starter pack", "user": "okay but I also need a charger", "label": "needs_response"}
+{"agent": "Our support hours are nine to five on weekdays", "user": "and on Saturday?", "label": "needs_response"}
+{"agent": "You can also fill out the form online", "user": "can you send me the link", "label": "needs_response"}
+{"agent": "The flight departs at seven in the morning from", "user": "hold on let me get a pen", "label": "needs_response"}
+{"agent": "Let me explain the three steps. First", "user": "actually I just want to cancel", "label": "needs_response"}
+{"agent": "We're sending you an email that includes", "user": "which email address?", "label": "needs_response"}
+{"agent": "Prices start at fifty dollars for the basic", "user": "I see, is that with tax?", "label": "needs_response"}
+{"agent": "The appointment is on Tuesday at", "user": "sure, but what time exactly?", "label": "needs_response"}
+{"agent": "Your appointment is on Tuesday at ten", "user": "no, I said Wednesday", "label": "correction"}
+{"agent": "Your flight to Boston leaves at", "user": "not Boston, Austin", "label": "correction"}
+{"agent": "So you would like the blue one in medium", "user": "large, not medium", "label": "correction"}
+{"agent": "Your account number ending in four five", "user": "no it's five four", "label": "correction"}
+{"agent": "Since you mentioned you have the pro plan", "user": "I have the basic plan actually", "label": "correction"}
+{"agent": "You ordered two pizzas, so", "user": "it was three", "label": "correction"}
+{"agent": "The delivery address is house twelve", "user": "that's wrong, it's twenty one", "label": "correction"}
+{"agent": "As I understand you want a refund", "user": "that's not what I asked", "label": "correction"}
+{"agent": "Your name is John Smith, right, and", "user": "Jon, J O N", "label": "correction"}
+{"agent": "Your order is being shipped to the downtown store", "user": "no, the airport one", "label": "correction"}
+{"agent": "So the main difference between the two is", "user": "uh", "label": "noise"}
+{"agent": "The basic plan includes unlimited local calls and", "user": "[cough]", "label": "noise"}
+{"agent": "Delivery usually takes three to five working days", "user": "honey can you grab the door", "label": "noise"}
+{"agent": "Your order should arrive by tomorrow evening", "user": "the the", "label": "noise"}
+{"agent": "First, open the app and go to settings, then", "user": "mom I'm on a call", "label": "noise"}
+{"agent": "The monthly fee comes to around twenty dollars", "user": "put that down please", "label": "noise"}
+{"agent": "The warranty covers manufacturing defects for one year", "user": "s", "label": "noise"}
+{"agent": "After that you'll get a one-time code that", "user": "(background TV) breaking news tonight", "label": "noise"}
