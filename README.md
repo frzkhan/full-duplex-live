@@ -6,7 +6,9 @@ A voice agent that **mimics full-duplex conversation** on top of ordinary half-d
 - **Real interruptions** (questions, corrections, "wait…"): it stops at the next word boundary, truncates its own history to what you actually heard, says "Oh, sure—", and answers.
 - **Safety net:** 2 s of continuous speech always makes it yield.
 
-The UI shows two live, scrolling waveforms with transcripts, one for you and one for the agent, plus a marker for every decision.
+![Two-lane UI: your mic and the agent's voice on one scrolling timeline, with transcripts and decision markers](docs/screenshot.png)
+
+*From the built-in preview: "Right, okay." is a backchannel and the agent keeps talking. Then "Wait, does checking…" interrupts, and the agent stops at a word boundary with its history cut to what was heard.*
 
 ## How it decides
 
